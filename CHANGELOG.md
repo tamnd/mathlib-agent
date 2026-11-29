@@ -4,6 +4,8 @@ Each release has a section. The newest release is first.
 
 ## Unreleased
 
+## v0.8.10 - 2026-11-29
+
 ## v0.8.9 - 2026-11-29
 
 ## v0.8.8 - 2026-11-29
